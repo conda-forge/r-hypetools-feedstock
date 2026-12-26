@@ -3,7 +3,7 @@
 
 package:
   name: r-hypetools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 731d747d1bc91a5a12abf9f39175a9bbaee0fb9c743ccd9b48e195a899b06b2b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
